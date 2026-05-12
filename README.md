@@ -1,8 +1,8 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=180&section=header&text=beekeeper24&fontSize=44&fontColor=ffffff&animation=fadeIn)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=180&section=header&text=LeeJunMo&fontSize=44&fontColor=ffffff&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Pretendard&weight=600&size=24&pause=1200&color=2563EB&center=true&vCenter=true&width=640&lines=Spring+Boot+%EA%B8%B0%EB%B0%98+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90;%EB%8F%84%EB%A9%94%EC%9D%B8%EC%9D%84+%EC%9D%BD%EA%B3%A0+API%EB%A1%9C+%ED%92%80%EC%96%B4%EB%82%B4%EB%8A%94+%EA%B0%9C%EB%B0%9C%EC%9E%90;Kotlin+%C2%B7+Java+%C2%B7+Spring+%C2%B7+MSA+%C2%B7+AI)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Pretendard&weight=600&size=24&pause=1200&color=2563EB&center=true&vCenter=true&width=640&lines=%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90;%EB%8F%84%EB%A9%94%EC%9D%B8%EC%9D%84+%EC%9D%BD%EA%B3%A0+API%EB%A1%9C+%ED%92%80%EC%96%B4%EB%82%B4%EB%8A%94+%EA%B0%9C%EB%B0%9C%EC%9E%90;Kotlin+%C2%B7+Java+%C2%B7+Spring+%C2%B7+MSA+%C2%B7+AI)](https://git.io/typing-svg)
 
 </div>
 
@@ -10,12 +10,12 @@
 
 ## About
 
-> 도메인을 이해하고, 안정적인 API와 서비스 구조로 풀어내는 백엔드 개발자입니다.  
+> 도메인을 이해하고, 안정적인 API와 서비스 구조로 풀어내는 풀스택 개발자입니다.  
 > Spring Boot, Kotlin/Java, JPA, Redis, Kafka, PostgreSQL을 중심으로 인증, 결제, 렌탈, AI 연동 기능을 구현해왔습니다.
 
 | 관심 영역 | 내용 |
 | --- | --- |
-| 백엔드 개발 | Spring Boot 기반 REST API, 인증/인가, 도메인 모델링, 테스트 |
+| 풀스택 개발 | Spring Boot 기반 REST API, 인증/인가, 도메인 모델링, 화면과 API 흐름 설계 |
 | 데이터 처리 | JPA, QueryDSL, PostgreSQL, Redis 캐싱/세션 |
 | 서비스 아키텍처 | MSA, Gateway, Eureka, Config Server, 내부 API 인증 |
 | 이벤트 기반 처리 | Kafka, Outbox 패턴, 비동기 도메인 이벤트 |
