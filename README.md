@@ -1,8 +1,10 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=180&section=header&text=LeeJunMo&fontSize=44&fontColor=ffffff&animation=fadeIn)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=LEEJUNMO&fontSize=70&fontAlignY=38&fontColor=ffffff&desc=%ED%92%80%EC%8A%A4%ED%83%9D%20%EA%B0%9C%EB%B0%9C%EC%9E%90&descAlignY=58&descSize=18&animation=twinkling" alt="header"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Pretendard&weight=600&size=24&pause=1200&color=2563EB&center=true&vCenter=true&width=640&lines=%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90;%EB%8F%84%EB%A9%94%EC%9D%B8%EC%9D%84+%EC%9D%BD%EA%B3%A0+API%EB%A1%9C+%ED%92%80%EC%96%B4%EB%82%B4%EB%8A%94+%EA%B0%9C%EB%B0%9C%EC%9E%90;Kotlin+%C2%B7+Java+%C2%B7+Spring+%C2%B7+MSA+%C2%B7+AI)](https://git.io/typing-svg)
+<a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=800&color=6DB33F&center=true&vCenter=true&width=720&lines=%EB%8F%84%EB%A9%94%EC%9D%B8%EC%9D%84+%EC%9D%BD%EA%B3%A0+API%EC%99%80+%ED%99%94%EB%A9%B4%EC%9C%BC%EB%A1%9C+%ED%92%80%EC%96%B4%EB%83%85%EB%8B%88%EB%8B%A4;Spring+Boot%EC%99%80+React%EB%A1%9C+%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A5%BC+%EB%A7%8C%EB%93%AD%EB%8B%88%EB%8B%A4;Kotlin+%C2%B7+Java+%C2%B7+Spring+%C2%B7+MSA+%C2%B7+AI">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=800&color=6DB33F&center=true&vCenter=true&width=720&lines=%EB%8F%84%EB%A9%94%EC%9D%B8%EC%9D%84+%EC%9D%BD%EA%B3%A0+API%EC%99%80+%ED%99%94%EB%A9%B4%EC%9C%BC%EB%A1%9C+%ED%92%80%EC%96%B4%EB%83%85%EB%8B%88%EB%8B%A4;Spring+Boot%EC%99%80+React%EB%A1%9C+%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A5%BC+%EB%A7%8C%EB%93%AD%EB%8B%88%EB%8B%A4;Kotlin+%C2%B7+Java+%C2%B7+Spring+%C2%B7+MSA+%C2%B7+AI" alt="tagline"/>
+</a>
 
 </div>
 
